@@ -1,17 +1,13 @@
-## Someone please edit this so the batchfiles actually look like they should. An experienced user could figure them out but they are badly mis-represented here.
-
 Welcome to the wiki page for the Minecraft Console Client.
 
 As most information is given in the readme with the download I will not be adding much to this page except advanced usage.
-
 
 Most people that use this for logging in alts to a server will love the following.
 
 This is a highly commented batch file and recommended only for advanced users of this software.
 
-***
-
-`@Echo off
+```batch
+@Echo off
 
 set /p Server= What Server would you like? (Input server here.)  
 REM This Statement adds your input for the Question "What server Ip?" into a variable called "Server"
@@ -46,15 +42,15 @@ REM A Nice file without all this crap would be like the following, (After the fi
 REM The REM command tells the file not to read this line or that line.  Look at "Log Off when Command Performed.bat" for a very clean file with no comments.
 REM START /MIN MinecraftClient.exe %Config%  user pass %Server%
 REM PING 1.1.1.1 -n 1 -w %DelayTime% >NUL
-REM TASKKILL /F /IM MinecraftClient.exe `
+REM TASKKILL /F /IM MinecraftClient.exe
+```
 
 ***
 The client software is in the directory C:\Minecraft\New
 
 This next batch file is another example one. (Log Off When Command Performed.bat)
 
-
-***
+```batch
 @Echo off
 
 set /p Server= What Server would you like? (Input server here.)  
@@ -66,41 +62,25 @@ CD C:\Minecraft\New
 START /MIN MinecraftClient.exe %Config%  user pass %Server%
 PING 1.1.1.1 -n 1 -w %DelayTime% >NUL
 TASKKILL /F /IM MinecraftClient.exe  
-
-
-***
+```
 
 Next batch file is even faster and more automated.  But very specialized in nature.
 
 I call it "release the alts."  Keep in mind doing something like this may get you banned from your favorite server if you abuse this.
 
-
-***
+```batch
 @Echo off
 
 CD C:\Minecraft\New
 
-
 START /MIN MinecraftClient.exe example.ini  user1 pass1 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user2 pass2 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user3 pass3 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user4 pass4 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user5 pass5 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user6 pass6 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user7 pass7 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user8 pass8 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user9 pass9 pvp.daegonner.com
-
 START /MIN MinecraftClient.exe example.ini  user10 pass10 pvp.daegonner.com
-
-***
-
-
+```
