@@ -25,4 +25,4 @@ ing
 ```
 This is useful when the console client is executed from other process (e.g. python) which they can easily get outputted text from stdout.
 
-`BasicIO-NoColor`: Is basically the same as above but with color code removed. (`ANSI escape code`)
+`BasicIO-NoColor`: Is basically the same as above but with color code removed. (`§c escape codes`)
