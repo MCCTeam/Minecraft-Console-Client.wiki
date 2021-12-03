@@ -8,6 +8,8 @@ You have to gather:
 
 You may find those information at [`wiki.vg`](https://wiki.vg).
 
+Here is a [pull request](https://github.com/MCCTeam/Minecraft-Console-Client/pull/1836) of updating from 1.17.1 to 1.18. You may take it as an example.
+
 # Step 1
 
 Update [`MinecraftClient/Protocol/ProtocolHandler.cs`](MinecraftClient/Protocol/ProtocolHandler.cs).
